@@ -7,6 +7,7 @@
 
 records/
 submissions/**/unchecked/
+submissions/proj
 syllabus/
 
 materials/**/_*
